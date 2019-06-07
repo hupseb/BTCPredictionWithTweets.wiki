@@ -5,4 +5,4 @@ It contains all collected tweets in the form of .bak files, which can be restore
 ### Table of Contents:
 * [000 - Literature research](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/000%20-%20Literature%20research): Contains the online sources as pdf files.
 * [008 - Bitfinex Orderbook](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/008%20-%20Bitfinex%20Orderbook): Contains the daily opening, high, low, and closing (OHLC) prices for Bitcoin of the exchange market Bitfinex.
-[009 - Mining bitcoin tweets - Full Archive API](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/009%20-%20Mining%20bitcoin%20tweets%20-%20Full%20Archive%20API): Contains the R code to collect tweets from the Full Archive API of Twitter.
+* [009 - Mining bitcoin tweets - Full Archive API](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/009%20-%20Mining%20bitcoin%20tweets%20-%20Full%20Archive%20API): Contains the R code to collect tweets from the Full Archive API of Twitter.
