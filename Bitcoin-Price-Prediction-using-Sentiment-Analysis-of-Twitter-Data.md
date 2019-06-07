@@ -2,3 +2,5 @@ This repository includes the data of the Master Thesis "Bitcoin Price Prediction
 
 It contains all collected tweets in the form of .bak files, which can be restored on any MS SQL Server 2007 or higher. In addition to the R source code files, the reader will find the .RData files with a snapshot of all variables during execution. The results have been summarized in Excel, and all ANOVA results are available as plain text files. Further, the LATEX template was uploaded as well as all the corresponding files for the compilation of this thesis.
 
+### Table of Contents:
+* [000 - Literature research](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/000%20-%20Literature%20research): Contains the online sources as pdf files.
