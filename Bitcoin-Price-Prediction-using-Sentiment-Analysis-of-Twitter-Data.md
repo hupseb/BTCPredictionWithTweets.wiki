@@ -1,5 +1,3 @@
-# Bitcoin Price Prediction using Sentiment Analysis of Twitter Data
-
 This repository includes the data of the Master Thesis "Bitcoin Price Prediction using Sentiment Analysis of Twitter Data".
 
 It contains all collected tweets in the form of .bak files, which can be restored on any MS SQL Server 2007 or higher. In addition to the R source code files, the reader will find the .RData files with a snapshot of all variables during execution. The results have been summarized in Excel, and all ANOVA results are available as plain text files. Further, the LATEX template was uploaded as well as all the corresponding files for the compilation of this thesis.
