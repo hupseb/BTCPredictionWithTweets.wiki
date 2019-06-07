@@ -15,3 +15,4 @@ It contains all collected tweets in the form of .bak files, which can be restore
 * [055 - ARIMAX model](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/055%20-%20ARIMAX%20model): Contains the R source code to forecast the Bitcoin price for the next day.
 * [060 - Presentation](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/060%20-%20Presentation): Contains the final presentation for the colloquium.
 * [070 - Master Thesis](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/070%20-%20Master%20Thesis): Contains the Master Thesis incl. LaTeX files.
+* [970 - SQL](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/970%20-%20SQL): Contains the SQL Server database files incl. all collected Bitcoin tweets and spam filters.
