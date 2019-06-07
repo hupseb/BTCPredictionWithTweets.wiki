@@ -13,3 +13,4 @@ It contains all collected tweets in the form of .bak files, which can be restore
 * [021 - Correlation - SentimentR](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/021%20-%20Correlation%20-%20SentimentR): Contains the R source code for analyzing the correlation between the lexicon-based sentiment results and the daily Bitcoin price.
 * [050 - Sentiment Analysis ML](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/050%20-%20Sentiment%20Analysis%20ML): Contains the R source code for analyzing the sentiment with machine learning based on the Figure Eight survey.
 * [055 - ARIMAX model](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/055%20-%20ARIMAX%20model): Contains the R source code to forecast the Bitcoin price for the next day.
+* [060 - Presentation](https://github.com/hupseb/BTCPredictionWithTweets/tree/master/060%20-%20Presentation): Contains the final presentation for the colloquium.
